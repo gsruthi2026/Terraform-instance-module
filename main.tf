@@ -1,5 +1,5 @@
 resource "aws_instance" "main" {
-  ami           = data.aws_ami.joindevops.id
+  ami           = data.aws_ami.join.id
   instance_type = var.instance_Type 
   vpc_security_group_ids = var.sg_ids    # not same for all instance user must pass.
 

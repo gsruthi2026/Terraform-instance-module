@@ -1,7 +1,7 @@
 # data reource block 
-data "aws_ami" "joindevops" {
+data "aws_ami" "join" {
   most_recent = true
-  owners      = "973714476881"
+  owners      = ["973714476881"]
   filter {
     name   = "name"
     values = ["Redhat-9-DevOps-Practice"]
@@ -18,6 +18,6 @@ data "aws_ami" "joindevops" {
 }
 
 output "ami_id"{
-    value = data.aws_ami.joindevops.id
+    value = data.aws_ami.join.id
 
 }
